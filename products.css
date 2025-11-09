@@ -1,0 +1,453 @@
+body {
+  margin: 0;
+  display: flex;
+  font-family: Arial, sans-serif;
+  width: 1400px;
+  background-color: white;}
+
+.container {
+  margin-left: 120px;
+  width: 1200px;
+  padding-top: 0px;
+  background-color: white;
+}
+
+
+header {
+  background: #f8f8f8;
+  padding: 10px;
+  height: 78px;
+  margin-left: 120px;
+  border-bottom: solid gray 1px;
+}
+
+.menu {
+  width: 156px;
+  height: 36px;
+  gap: 10px;
+  background-color: white;
+}
+
+.menu>a {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-style: regular;
+  font-size: 14px;
+  color: black;
+  margin-right: 40px;
+}
+
+.select {
+  height: 20px;
+}
+
+.rounded-circle {
+  height: 20px;
+  width: 20px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-bar {
+  margin-top: 10px;
+  margin-left: 150px;
+  padding-left: 0px;
+  padding-right: 30px;
+  height: 44px;
+}
+.cheatsheet {
+  font-size: 28px;
+  margin-left: 0px;
+  padding-left: 0px;
+  margin-right: 70px;
+}
+
+input[type="text"] {
+  padding: 15px;
+  width: 690px;
+  height: 40px;
+  font-size: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  border-radius: 25px;
+  border-color: gray;
+  border-width: 1px;
+}
+
+.search-icon {
+  position: absolute;
+  margin-left: -45px;
+  margin-top: 8px;
+  height: 19px;
+  width: 19px;
+  align-self: flex-start;
+  border-color: black;
+  font-size: 22px;
+}
+
+.icons {
+  font-size: 28px;
+  margin-left: 140px;
+  height: 40px;
+  width: 130px;
+  align-items: end;
+}
+
+.arrivals {
+  width: 1100px;
+  height: 810px;
+  margin-left: 155px;
+  margin-top: 50px;
+  gap: 28px;
+  display: flex;
+}
+
+.category {
+  height: 800px;
+  width: 150px;
+  padding: 10px;
+  gap: 10px;
+}
+
+.shoes.brands.colours.size.price {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.category h4{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: black;
+  text-align: center;
+  font-style: bold;
+}
+
+.category h5{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: black;
+  text-align: start;
+  text-decoration: underline solid;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.category a{
+  text-decoration: none;
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0;
+  font-weight: 400;
+  line-height: 100%;
+  line-height: 10px;
+}
+
+.check {
+  align-items: start;
+  cursor: pointer;
+  display: block;
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: -20px;
+  cursor: pointer;
+  font-size: 16px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  color: black;
+  opacity: 1;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+}
+
+.check input{
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+span.checkmark {
+    width: 20px;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 4px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: white;
+}
+
+.check input:checked ~ .checkmark {
+    background-color: #2196F3;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.check input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.check .checkmark:after {
+  left: 5px;
+  top: 3px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+.show-more {
+  display: flex;
+  font-size: 12px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 8%;
+  font-weight: 400;
+  padding-left: 10px;
+}
+
+span.show-more-icon {
+  font-size: 12px;
+}
+
+.vl {
+  border-left: 0.5px solid gray;
+  height: 900px;
+  position: absolute;
+  margin-left: 190px;
+  top: 160;
+}
+
+.price {
+  width: 140px;
+}
+
+.price button{
+  width: 40px;
+  height: 20px;
+  border-radius: 5px;
+  border: 0.6px solid gray;
+  padding-left: -10px;
+  text-align: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 0px;
+  margin-right: 10px;
+}
+
+.hl {
+  border-top: 1px solid black;
+  width: 15px;
+  position: absolute;
+  margin-left: 40px;
+  top: 1030px;
+}
+
+.filter {
+  width: 880px;
+  display: flex;
+  padding-left: 720px;
+}
+
+.filter button{
+  width: 160px;
+  height: 45px;
+  border-radius: 8px;
+  border: 0.5px solid gray;
+  padding-right: 9px;
+  padding-left: 9px;
+  gap: 10px;
+  background-color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  padding-top: 0px;
+}
+
+.arrivals-icon {
+  font-size: 24px;
+}
+
+.col-3 {
+  padding-top: 10px;
+  width: 210px;
+
+}
+
+.cards {
+  margin-top: 10px;
+  width: 880px;
+  height: 715px;
+  padding-left: 20px;
+  display: inline-block;
+}
+
+.card {
+  width: 210px;
+  height: 230px;
+  padding: 10px;
+}
+
+.card-body {
+  width: 185px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.card img{
+    width: 185px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+}
+
+h5.card-title {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0;
+  font-weight: 400;
+  line-height: 100%;
+  font-style: initial;
+  margin-left: -10px;
+  margin-top: -10px;
+}
+
+.star-icon {
+  font-size: 8px;
+  margin-left: -10px;
+  color: yellow;
+}
+
+.comment {
+  font-size: 10px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  color: black;
+  margin-top: -2px;
+  margin-left: 2px;
+}
+
+.camera-icon {
+  font-size: 8px;
+  margin-left: 2px
+}
+
+.rating {
+  display: flex;
+  align-items: flex-start;
+  margin-top: -5px;
+}
+
+.value {
+  display: flex;
+}
+
+.prices {
+  display: flex;
+  align-items: flex-start;
+  margin-left: -10px;
+}
+
+.discounted-price {
+  font-size: 8px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: purple;
+  margin-right: 3px;
+}
+
+.real-price {
+  font-size: 8px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0;
+  font-weight: 400;
+  text-decoration: line-through;
+  color: gray;
+}
+
+.buttons {
+  display: flex;
+  align-items: flex-start;
+  margin-left: -10px;
+  margin-top: 2px;
+}
+
+.buttons button {
+  width: 30px;
+  height: 9px;
+  border-radius: 4px;
+  gap: 5px;
+  font-size: 3.5px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500px;
+  color: black;
+  border: 0px;
+  opacity: 1;
+  padding: 0px;
+}
+
+.free-shipping {
+  background-color: rgba(31, 231, 104, 0.2);
+  margin-right: 3px;
+}
+
+.coupon-deal {
+  background-color: rgba(255, 192, 203, 0.4);
+}
+
+.heart-icon {
+  font-size: 20px;
+  color: purple;
+  align-items: flex-end;
+  margin-right: 10px;
+}
+
+.products-more {
+  margin-top: 50px;
+}
+
+.products-more button{
+  margin-top: 20px;
+  height: 35px;
+  width: 600px;
+  display: flex;
+  font-size: 12px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 8%;
+  font-weight: 600;
+  align-self: center;
+  padding-top: 10px;
+  padding-left: 250px;
+  margin-left: 140px;
+  background-color: white;
+  border: 0.5px solid gray;
+  border-radius: 10px;
+  color: black;
+  opacity: 1;
+}
+
+span.products-more-icon {
+  font-size: 12px;
+}
+
+.col-1 img{
+  height: 1440px;
+  object-fit: cover;
+  object-position: center;
+}
