@@ -95,65 +95,291 @@ input[type="text"] {
   align-items: end;
 }
 
-
-
-.similar-items {
-  width: 1120px;
-  height: 810px;
+.addtocard {
+  width: 250px;
+  height: 300px;
+  padding: 10px;
   margin-left: 150px;
   margin-top: 30px;
 }
 
-.col-3 {
-  padding-top: 10px;
+.addtocard .card{
+  width: 550px;
+  border: none;
+}
+
+.carousel {
+  width: 230px;
+}
+
+.addtocard .card img{
+  border: 0.2px solid gray;
+  width: 230px;
+  height: 275px;
+  object-fit: contain;
+  object-position: center;
+  position: relative;
+  border-radius: 8px;
+}
+
+button.carousel-control-prev{
+  width: 16px;
+  height: 16px;
+  margin-top: 190px;
+  margin-left: 10px;
+  margin-right: 10px;
+  opacity: 1;
+  color: black;
+  position: absolute;
+}
+
+button.carousel-control-next{
+  width: 16px;
+  height: 16px;
+  margin-top: 190px;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: black;
+  opacity: 1;
+  position: absolute;
+}
+
+.carousel-control-prev-icon {
+  filter: brightness(0) invert(0) contrast(1);
+}
+
+.carousel-control-next-icon {
+  filter: brightness(0) invert(0) contrast(1);
+}
+
+.addtocard .card-body {
+  margin-left: 50px;
+  width: 290px;
+  height: 180px;
+  padding-top: 0;
+}
+
+.addtocard .card-title {
+  width: 290px;
+  height: 38px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0%;
+}
+
+.addtocard .rating {
+  width: 200px;
+  height: 17px;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+
+.addtocard .rate {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.addtocard .star-icon {
+  font-size: 16px;
+  color: yellow;
+  margin-right: -5px;
+  letter-spacing: 0;
+}
+
+.addtocard .comment {
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  color: black;
+  margin-top: -15px;
+  margin-left: 2px;
+}
+
+.addtocard .camera-icon {
+  font-size: 15px;
+}
+
+.addtocard .prices {
+  display: flex;
+  align-items: flex-start;
+}
+
+.addtocard .discounted-price {
+  font-size: 18px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: #6a1b9a;
+  margin-right: 5px;
+}
+
+.addtocard .real-price {
+  font-size: 18px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0;
+  font-weight: 400;
+  text-decoration: line-through;
+  color: gray;
+}
+
+.addtocard .buttons {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 5px;
+}
+
+.addtocard .buttons button {
+  width: 65px;
+  height: 19px;
+  border-radius: 15px;
+  font-size: 7px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  color: black;
+  border: 0px;
+  opacity: 1;
+  padding: 0px;
+}
+
+.addtocard .free-shipping {
+  background-color: rgba(31, 231, 104, 0.2);
+  margin-right: 3px;
+}
+
+.addtocard .coupon-deal {
+  background-color: rgba(255, 192, 203, 0.4);
+}
+
+.about {
+  font-size: 12px;
+  font-weight: 400px;
+  color: black;
+  letter-spacing: 0px;
+  width: 255px;
+  height: 60px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-bottom: 5px;
+  margin-top: 0px;
+}
+
+.about a{
+  color: black;
+}
+
+.dropdowns {
+  margin-top: 15px;
+  display: flex;
+  width: 250px;
+  height: 35px;
+}
+
+.btn-group button {
+  width: 120px;
+  height: 35px;
+  border-radius: 6px;
+  border: 0.4px solid gray;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: start;
+  margin-right: 10px;
+  opacity: 1;
+  line-height: 100%;
+}
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+.dropdown-icon {
+  float: inline-end;
+}
+
+.add-card .heart-icon {
+  font-size: 40px;
+  color: #6a1b9a;
+  align-items: end;
+  position: absolute;
+  padding-left: 5px;
+  margin-top: -10px;
+}
+
+.add-card {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  width: 290px;
+}
+
+.add-card button {
+  width: 250px;
+  height: 40px;
+  margin-top: 0px;
+  border-radius: 12px;
+  gap: 12px;
+  font-weight: 700px;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-right: 0;
+}
+
+section.similar-items {
+  margin-left: 150px;
+  padding: 10px;
+  width: 1120px;
+}
+
+.similar-items h4{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0px;
+  margin-bottom: 0px;
+}
+
+.similar-items .row .col {
   width: 210px;
+  margin-right: 0px;
+  padding-right: 0px;
 }
 
-.cards {
-  margin-top: 10px;
-  width: 880px;
-  height: 715px;
-  padding-left: 20px;
-  display: inline-block;
-}
-
-.card {
+section.similar-items .card {
   width: 210px;
   height: 230px;
   padding: 10px;
 }
 
-.card-body {
+section.similar-items .card-body {
   width: 185px;
-  height: 50px;
-  margin-bottom: 10px;
 }
 
-.card img{
+section.similar-items .card img{
     width: 185px;
     height: 150px;
     object-fit: cover;
     object-position: center;
 }
 
-h5.card-title {
+section.similar-items h5 {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   font-size: 12px;
   letter-spacing: 0;
-  font-weight: 400;
+  font-weight: 500;
   line-height: 100%;
   font-style: initial;
   margin-left: -10px;
   margin-top: -10px;
 }
 
-.star-icon {
+section.similar-items .star-icon {
   font-size: 8px;
   margin-left: -10px;
   color: yellow;
 }
 
-.comment {
+section.similar-items .comment {
   font-size: 10px;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   font-weight: 400;
@@ -162,37 +388,37 @@ h5.card-title {
   margin-left: 2px;
 }
 
-.camera-icon {
+section.similar-items .camera-icon {
   font-size: 8px;
   margin-left: 2px
 }
 
-.rating {
+section.similar-items .rating {
   display: flex;
   align-items: flex-start;
   margin-top: -5px;
 }
 
-.value {
+section.similar-items .value {
   display: flex;
 }
 
-.prices {
+section.similar-items .prices {
   display: flex;
   align-items: flex-start;
   margin-left: -10px;
 }
 
-.discounted-price {
+section.similar-items .discounted-price {
   font-size: 8px;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   letter-spacing: 0;
   font-weight: 400;
-  color: purple;
+  color: #6a1b9a;
   margin-right: 3px;
 }
 
-.real-price {
+section.similar-items .real-price {
   font-size: 8px;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   letter-spacing: 0;
@@ -201,14 +427,14 @@ h5.card-title {
   color: gray;
 }
 
-.buttons {
+section.similar-items .buttons {
   display: flex;
   align-items: flex-start;
   margin-left: -10px;
   margin-top: 2px;
 }
 
-.buttons button {
+section.similar-items .buttons button {
   width: 30px;
   height: 9px;
   border-radius: 4px;
@@ -222,24 +448,27 @@ h5.card-title {
   padding: 0px;
 }
 
-.free-shipping {
+section.similar-items .free-shipping {
   background-color: rgba(31, 231, 104, 0.2);
   margin-right: 3px;
 }
 
-.coupon-deal {
+section.similar-items .coupon-deal {
   background-color: rgba(255, 192, 203, 0.4);
 }
 
-.heart-icon {
+section.similar-items .heart-icon {
   font-size: 20px;
-  color: purple;
+  color: #6a1b9a;
   align-items: flex-end;
   margin-right: 10px;
 }
 
+.products-more {
+  margin-bottom: 20px;
+}
+
 .products-more button{
-  margin-top: 20px;
   height: 35px;
   width: 600px;
   display: flex;
@@ -248,9 +477,9 @@ h5.card-title {
   letter-spacing: 8%;
   font-weight: 600;
   align-self: center;
-  padding-top: 10px;
   padding-left: 250px;
-  margin-left: 140px;
+  margin-left: auto;
+  margin-right: auto;
   background-color: white;
   border: 0.5px solid gray;
   border-radius: 10px;
@@ -272,8 +501,6 @@ footer {
   height: 260px;
   gap: 24px;
   padding-left: 14px;
-  margin-bottom: 30px;
-  margin-top: 30px;
 }
 
 .footer-links {
@@ -345,7 +572,7 @@ input[type="email"] {
 button {
   padding: 8px 12px;
   margin-top: 5px;
-background-color: #6a1b9a;
+  background-color: #6a1b9a;
   color: white;
   border: none;
 }
@@ -415,7 +642,7 @@ p.back {
 }
 
 .col-1 img{
-  height: 1440px;
+  height: 2070px;
   object-fit: cover;
   object-position: center;
 }
